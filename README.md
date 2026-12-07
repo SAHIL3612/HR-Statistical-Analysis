@@ -21,9 +21,9 @@ This project delivers a complete descriptive, inferential, outlier, and trend an
 - **Python 3.15** (`pandas`, `numpy`, `scipy`, `matplotlib`, `seaborn`, `openpyxl`, `python-docx`)
 - **Jupyter Notebook** (`nbconvert`, `ipykernel`)
 - **Microsoft Excel** (workbook structure and formatting)
-- **Microsoft Word** (technical report formatting and PDF generation)
+- **Microsoft Word** (technical report formatting and PDF )
 
-*(No Power BI was used in this Week 2 analysis, per assignment rules.)*
+
 
 ---
 
